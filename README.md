@@ -8,9 +8,9 @@ One device, *Internet connection*, with these entities:
 
 | Entity | Example |
 |---|---|
-| Public IP | `93.142.10.77` |
-| Provider | `Hrvatski Telekom` |
-| ASN | `AS5391` |
+| Public IP | `203.0.113.25` |
+| Provider | `Example Telecom` |
+| ASN | `AS64500` |
 | Country | `Croatia` |
 | City | `Zagreb` |
 | Network type (off by default) | `isp` |
