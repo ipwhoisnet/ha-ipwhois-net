@@ -1,0 +1,12 @@
+{
+  "domain": "ipwhois_net",
+  "name": "IPWHOIS.net",
+  "codeowners": ["@ipwhoisnet"],
+  "config_flow": true,
+  "documentation": "https://github.com/ipwhoisnet/ha-ipwhois-net",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/ipwhoisnet/ha-ipwhois-net/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

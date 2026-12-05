@@ -1,0 +1,35 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "IPWHOIS.net",
+        "description": "Shows the public IP address of this Home Assistant, its provider and location, and whether the address is on the IPWHOIS.net blacklist.",
+        "data": { "api_key": "API key (optional)" },
+        "data_description": { "api_key": "Without a key you get 200 lookups a day, plenty for this integration. A free key from ipwhois.net/account/api gives 1,000." }
+      }
+    },
+    "error": { "cannot_connect": "Could not reach ipwhois.net. Check the connection and the API key." },
+    "abort": { "already_configured": "IPWHOIS.net is already set up." }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": { "api_key": "API key (optional)", "scan_minutes": "Check every (minutes)" }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ip": { "name": "Public IP" },
+      "isp": { "name": "Provider" },
+      "asn": { "name": "ASN" },
+      "country": { "name": "Country" },
+      "city": { "name": "City" },
+      "type": { "name": "Network type" }
+    },
+    "binary_sensor": {
+      "blacklisted": { "name": "Blacklisted" },
+      "vpn": { "name": "VPN or proxy" }
+    }
+  }
+}
